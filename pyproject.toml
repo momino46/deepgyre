@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepgyre"
+version = "1.0.0"
+description = "Official Python client for the DeepGyre on-chain analytics API. Single file, standard library only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "DeepGyre" }]
+keywords = ["crypto", "on-chain", "honeypot", "whale", "blockchain", "api"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://deepgyre.com/"
+Documentation = "https://deepgyre.com/api-docs"
+Repository = "https://github.com/momino46/deepgyre"
+
+[tool.setuptools]
+py-modules = ["deepgyre"]
