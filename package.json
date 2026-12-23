@@ -1,0 +1,33 @@
+{
+  "name": "deepgyre",
+  "version": "1.0.0",
+  "description": "Official JavaScript client for the DeepGyre on-chain analytics API. Single file, zero dependencies.",
+  "type": "module",
+  "main": "deepgyre.js",
+  "exports": {
+    ".": "./deepgyre.js"
+  },
+  "files": [
+    "deepgyre.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "crypto",
+    "on-chain",
+    "honeypot",
+    "whale",
+    "blockchain",
+    "api"
+  ],
+  "author": "DeepGyre",
+  "license": "MIT",
+  "homepage": "https://deepgyre.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/momino46/deepgyre.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
